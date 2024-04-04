@@ -4,4 +4,4 @@
 * Rafael Stocco Vieira / 10419207
 
 # Tema do Trabalho:
-Desenvolver um software para um restaurante, com um aplicativo próprio para fazer entregas
+Desenvolver um aplicativo próprio de um restaurante para realizar entregas.
